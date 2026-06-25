@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sky-50: #f0f9fc;
+  --color-sky-100: #d9f0f7;
+  --color-sky-200: #b3e0ef;
+  --color-sky-300: #7ec8e0;
+  --color-sky-400: #4aadc9;
+  --color-sky-500: #2a94b3;
+  --color-sky-600: #1f7894;
+  --color-sky-700: #1c6178;
+  --color-sky-800: #1d5163;
+  --color-sky-900: #1c4454;
+
+  --color-mist-50: #f4fbf9;
+  --color-mist-100: #e6f5f1;
+  --color-mist-200: #ccebe3;
+  --color-mist-300: #a3d9cc;
+  --color-mist-400: #72c0ad;
+  --color-mist-500: #4fa892;
+  --color-mist-600: #3d8876;
+  --color-mist-700: #346d60;
+  --color-mist-800: #2e574f;
+  --color-mist-900: #294842;
+
+  --font-sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, var(--color-sky-50) 0%, #ffffff 40%);
+  color: var(--color-sky-900);
+  min-height: 100vh;
+}
+
+/* Typography and spacing defaults */
+:root {
+  --site-max-width: 80rem;
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+}
+
+html, body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+/* Small utility for lightweight skeletons when data is loading */
+.skeleton {
+  background: linear-gradient(90deg, #f3f4f6 0%, #eceff1 50%, #f3f4f6 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.2s linear infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0 }
+  100% { background-position: -200% 0 }
+}
+

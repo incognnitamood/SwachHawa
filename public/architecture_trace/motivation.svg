@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#f8fafc" />
+  <g transform="translate(60,60)">
+    <rect width="1080" height="680" rx="12" fill="#ffffff" stroke="#e2e8f0" />
+    <text x="540" y="360" font-family="system-ui, -apple-system, Roboto, 'Segoe UI', Arial" font-size="48" fill="#0f172a" text-anchor="middle">Motivation (placeholder)</text>
+  </g>
+</svg>
